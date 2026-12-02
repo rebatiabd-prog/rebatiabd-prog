@@ -21,5 +21,5 @@ Je suis **Développeur Full Stack** passionné par la création d'applications w
  
 ### 📫 Contact
  
-[LinkedIn](https://linkedin.com/in/hocine-abderrahmane-rebati) · [abdweb.dev15@outlook.com](mailto:abdweb.dev15@outlook.com)
+[LinkedIn](https://linkedin.com/in/hocine-abderrahmane-rebati) · [rebatiabderrahmane@gmail.com](mailto:rebatiabderrahmane@gmail.com)
  
